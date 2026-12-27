@@ -830,6 +830,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [blood-calculator](https://github.com/pedrohvsouza/blood-calculator) - GNOME Calculator rewritten without a toolkit.
 - [bloodshot (eduardozf)](https://github.com/eduardozf/bloodshot) - Screenshot tool for Linux with annotations, text recognition and uploads to S3.
 - [bloodsnap](https://github.com/navinor/bloodsnap) - Screenshots and screen recording with an editor for Windows 11.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Sixty small image, video, audio, text and file tools in the Windows tray. ([Site](https://traylit.pranshubasak.site))
 
 ### Disk and file managers
 
