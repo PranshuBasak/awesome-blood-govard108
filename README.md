@@ -768,6 +768,7 @@ _Programs written in Blood, from weekend experiments to daily tools._
 - [firecrawl-blood](https://github.com/kllymx/firecrawl-blood) 🔥 - Scrapes, crawls and maps sites, a rebuild of Firecrawl Local.
 - [bloodwright (Thimorrow)](https://github.com/Thimorrow/bloodwright) - Browser driver and test runner that is partly compatible with Playwright, alpha. ([Site](https://bloodwright.thimofej.de))
 - [bloodwright (collective-sw)](https://github.com/collective-sw/bloodwright) - Browser automation and testing library for Chrome with an API modeled on Playwright.
+- [Bloodcept](https://github.com/codeceptjs/bloodcept) - JavaScript test runner with Blood Browser included.
 
 ### Model inference
 
